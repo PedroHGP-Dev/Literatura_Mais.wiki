@@ -32,7 +32,7 @@ Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
   *Estudo comparativo de concorrentes (Skeelo, MasterNow, etc.) e mapeamento do acervo do app.*
 
 * **[Fase 3 – Prototipação de Interface](Fase-3-–-Prototipação-de-Interface)**
-  *Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente) e organização do código-fonte em Flutter.*
+  *Telas do Figma, padrão visual (Dark Mode / Roxo Gradiente)*
 
 * **[Fase 4 – Análise dos Widgets Flutter e Planejamento das Interfaces](Fase-4-–-Análise-dos-Widgets-Flutter-e-Planejamento-das-Interfaces)**
   *Mapeamento das telas do protótipo e justificativa dos widgets selecionados no Flutter.*
