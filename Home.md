@@ -37,5 +37,5 @@ Para explorar os detalhes do desenvolvimento, acesse as seções abaixo:
 * **[Fase 4 – Análise dos Widgets Flutter e Planejamento das Interfaces](Fase-4-–-Análise-dos-Widgets-Flutter-e-Planejamento-das-Interfaces)**
   *Mapeamento das telas do protótipo e justificativa dos widgets selecionados no Flutter.*
 
-* **[Fase 5 – Implementação das Interfaces do APP](Fase-5---Implementação-das-interfaces-do-app)**
+* **[Fase 5 – Implementação das Interfaces do APP](Fase-5-–-Implementação-das-interfaces-do-app)**
   *Produção e implementação das telas do aplicativo em Flutter.*
